@@ -1,0 +1,15 @@
+# Data files - never push data to GitHub
+data/
+
+# Secrets - never push passwords
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Logs and dbt build output
+logs/
+target/
+dbt_packages/
